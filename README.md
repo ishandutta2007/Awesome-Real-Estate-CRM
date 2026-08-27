@@ -48,107 +48,30 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-* **[Follow Up Boss](https://www.followupboss.com/)**
-
-  Real-estate-focused CRM centered on lead management, speed-to-lead, automated follow-up, team accountability, lead routing, and integrations.
-
-
-
-* **[kvCORE](https://www.insiderealestate.com/kvcore/)**
-
-  All-in-one real estate platform combining CRM, IDX websites, lead generation, marketing automation, smart campaigns, and brokerage/team tools.
-
-
-
-* **[Wise Agent](https://wiseagent.com/)**
-
-  Real estate CRM focused on contact management, lead tracking, transaction management, follow-up campaigns, automation, and team collaboration.
-
-
-
-* **[LionDesk](https://www.liondesk.com/)**
-
-  Real-estate CRM historically focused on lead management, automated follow-up, communication, campaigns, and transaction workflows.
-
-  **Status note:** LionDesk was reported as discontinued in September 2025, so this entry is primarily historical rather than a current SaaS recommendation.
-
-
-
-* **[Real Geeks](https://www.realgeeks.com/)**
-
-  Real estate lead-generation and CRM platform combining IDX websites, lead capture, marketing automation, lead management, and agent follow-up.
-
-
-
-* **[Propertybase](https://www.propertybase.com/)**
-
-  Enterprise-oriented real estate CRM and marketing platform built around Salesforce, providing brokerage CRM, lead management, marketing, and real-estate workflows.
-
-
-
-* **[Top Producer](https://www.topproducer.com/)**
-
-  Established real estate CRM focused on contact management, MLS-connected workflows, follow-up, prospecting, marketing, and agent productivity.
-
-
-
-* **[CINC](https://www.cincpro.com/)**
-
-  Real estate lead-generation and CRM platform combining IDX websites, lead capture, lead nurturing, marketing automation, and agent workflows.
-
-
-
-* **[HubSpot CRM](https://www.hubspot.com/products/crm)**
-
-  General-purpose CRM with strong applicability to real estate teams through contact management, pipelines, marketing automation, email, forms, workflows, and integrations.
-
-
-
-* **[Zoho CRM](https://www.zoho.com/crm/)**
-
-  General-purpose CRM supporting leads, contacts, deals, workflows, automation, analytics, communication, and extensive customization for real estate organizations.
-
-
+| Platform | Description | Starting Price | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Follow Up Boss](https://www.followupboss.com/)** | Real-estate-focused CRM centered on lead management, speed-to-lead, automated follow-up, team accountability, lead routing, and integrations. | $69/user/month | 14-day free trial (no credit card required; access to core CRM features) |
+| **[kvCORE](https://www.insiderealestate.com/kvcore/)** | All-in-one real estate platform combining CRM, IDX websites, lead generation, marketing automation, smart campaigns, and brokerage/team tools. | ~$499/month (Solo agent) / ~$500/month (Small teams) | No free tier or trial (Demo available; often subsidized via brokerages like eXp) |
+| **[Wise Agent](https://wiseagent.com/)** | Real estate CRM focused on contact management, lead tracking, transaction management, follow-up campaigns, automation, and team collaboration. | $49/month (or $490/year) | 14-day free trial (full feature access, no contract) |
+| **[LionDesk](https://www.liondesk.com/)** | Real-estate CRM historically focused on lead management, automated follow-up, communication, and transaction workflows (*Discontinued September 2025*). | ~$25/month (Historical) | 14-day free trial (Historical; no credit card required) |
+| **[Real Geeks](https://www.realgeeks.com/)** | Real estate lead-generation and CRM platform combining IDX websites, lead capture, marketing automation, lead management, and agent follow-up. | ~$299/month | No free tier or trial (Interactive tour & demo only; ~$500 setup fee) |
+| **[Propertybase](https://www.propertybase.com/)** | Enterprise-oriented real estate CRM and marketing platform built around Salesforce, providing brokerage CRM, lead management, marketing, and real-estate workflows. | ~$89/user/month (annual billing) | No free tier or trial (Demo available) |
+| **[Top Producer](https://www.topproducer.com/)** | Established real estate CRM focused on contact management, MLS-connected workflows, follow-up, prospecting, marketing, and agent productivity. | $179/user/month (Pro plan) | No free tier or trial (Demo available; 1-year contract typically required) |
+| **[CINC](https://www.cincpro.com/)** | Real estate lead-generation and CRM platform combining IDX websites, lead capture, lead nurturing, marketing automation, and agent workflows. | ~$900/month | No free tier or trial (Custom demo only) |
+| **[HubSpot CRM](https://www.hubspot.com/products/crm)** | General-purpose CRM with strong applicability to real estate teams through contact management, pipelines, marketing automation, email, forms, workflows, and integrations. | $15/seat/month (Starter tier) | Free forever (Up to 2 users, unlimited contacts, basic email/forms/chat) |
+| **[Zoho CRM](https://www.zoho.com/crm/)** | General-purpose CRM supporting leads, contacts, deals, workflows, automation, analytics, communication, and extensive customization for real estate organizations. | $14/user/month (Standard tier billed annually) | Free forever (Up to 3 users, 1 GB storage, basic contact/deal management, no workflows) |
 
 ### Additional Notable SaaS / Hosted Platforms
 
-
-
-* **[Follow Up Boss](https://www.followupboss.com/)** — Lead management, lead routing, speed-to-lead, and follow-up automation.
-
-* **[kvCORE](https://www.insiderealestate.com/kvcore/)** — CRM + IDX + lead generation + marketing automation.
-
-* **[Wise Agent](https://wiseagent.com/)** — Contact management and real-estate follow-up automation.
-
-* **[Real Geeks](https://www.realgeeks.com/)** — IDX, lead generation, CRM, and marketing.
-
-* **[Propertybase](https://www.propertybase.com/)** — Enterprise brokerage CRM and marketing.
-
-* **[Top Producer](https://www.topproducer.com/)** — Real estate CRM and prospecting workflows.
-
-* **[CINC](https://www.cincpro.com/)** — Lead generation, IDX, nurturing, and CRM.
-
-* **[HubSpot](https://www.hubspot.com/)** — General-purpose CRM adaptable to real estate.
-
-* **[Zoho CRM](https://www.zoho.com/crm/)** — Customizable CRM and automation platform.
-
-* **[Chime](https://chime.me/)** — Real estate CRM, IDX, lead generation, marketing automation, and team management.
-
-* **[Sierra Interactive](https://www.sierrainteractive.com/)** — Real estate websites, IDX, lead generation, CRM, and marketing automation.
-
-* **[BoomTown](https://www.boomtownroi.com/)** — Real estate lead generation, IDX websites, CRM, and marketing automation.
-
-* **[Lofty](https://www.lofty.com/)** — Real estate CRM and AI-powered lead generation, marketing, website, and transaction workflows.
-
-* **[Realvolve](https://www.realvolve.com/)** — Real estate CRM with workflow automation, transaction management, and customizable processes.
-
-* **[IXACT Contact](https://www.ixactcontact.com/)** — Real estate CRM focused on contacts, prospecting, follow-up, marketing, and productivity.
-
-* **[Propertybase GO](https://www.propertybase.com/)** — Real estate CRM and brokerage-focused workflows.
-
-* **[BoldTrail](https://www.insiderealestate.com/boldtrail/)** — Real estate CRM, website, lead generation, marketing, and brokerage technology.
+| Platform | Description | Starting Price | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Lofty](https://www.lofty.com/)** *(formerly Chime)* | Real estate CRM and AI-powered lead generation, marketing, website, and transaction workflows. | $449/month (Core tier) | No free tier or trial (1-on-1 demo available; ~$500 setup fee) |
+| **[Sierra Interactive](https://www.sierrainteractive.com/)** | Real estate websites, IDX, lead generation, CRM, and marketing automation. | ~$359.95/month (Single user) | No free tier or trial (Demo available) |
+| **[BoomTown](https://www.boomtownroi.com/)** | Real estate lead generation, IDX websites, CRM, and marketing automation. | ~$1,000/month | No free tier or trial (Demo available) |
+| **[Realvolve](https://www.realvolve.com/)** | Real estate CRM with workflow automation, transaction management, and customizable processes. | $94/month (Basic plan) | 14-day free trial (no credit card required) |
+| **[IXACT Contact](https://www.ixactcontact.com/)** | Real estate CRM focused on contacts, prospecting, follow-up, marketing, and productivity. | $46.75/month (billed annually) | 5-week (35-day) free trial (full system access, no credit card required) |
+| **[Propertybase GO](https://www.propertybase.com/)** | Real estate CRM and brokerage-focused workflows. | ~$399/month | No free tier or trial (Demo available) |
+| **[BoldTrail](https://www.insiderealestate.com/boldtrail/)** | Real estate CRM, website, lead generation, marketing, and brokerage technology by Inside Real Estate. | ~$499/month (Solo agent) | No free tier or trial (Demo available; typically 12-month contract) |
 
 
 
