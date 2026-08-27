@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02" />
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="pulseGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 46px;
+      fill: url(#primaryGrad);
+      filter: drop-shadow(0 4px 12px rgba(129, 140, 248, 0.4));
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 400;
+      font-size: 19px;
+      fill: #94a3b8;
+    }
+    .tag {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      fill: #e2e8f0;
+    }
+    .grid-line {
+      stroke: #334155;
+      stroke-opacity: 0.25;
+      stroke-dasharray: 4,4;
+    }
+    .pulse-circle {
+      animation: pulse 3s ease-in-out infinite;
+    }
+    .float-item {
+      animation: float 4s ease-in-out infinite alternate;
+    }
+    .rotate-radar {
+      transform-origin: 1020px 170px;
+      animation: rotate 10s linear infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 0.4; }
+      50% { transform: scale(1.15); opacity: 0.9; }
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-8px); }
+    }
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+
+  <!-- Background Base -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)" />
+  <rect width="1198" height="358" x="1" y="1" rx="15" fill="none" stroke="url(#primaryGrad)" stroke-width="1.5" stroke-opacity="0.4" />
+
+  <!-- Background Tech Grid Lines -->
+  <g class="grid-line">
+    <line x1="100" y1="0" x2="100" y2="360" />
+    <line x1="250" y1="0" x2="250" y2="360" />
+    <line x1="400" y1="0" x2="400" y2="360" />
+    <line x1="550" y1="0" x2="550" y2="360" />
+    <line x1="700" y1="0" x2="700" y2="360" />
+    <line x1="850" y1="0" x2="850" y2="360" />
+    <line x1="1000" y1="0" x2="1000" y2="360" />
+    <line x1="0" y1="90" x2="1200" y2="90" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+  </g>
+
+  <!-- Glowing background orbs -->
+  <circle cx="200" cy="180" r="130" fill="#38bdf8" fill-opacity="0.08" filter="url(#glow)" />
+  <circle cx="1020" cy="170" r="140" fill="#818cf8" fill-opacity="0.12" filter="url(#glow)" />
+
+  <!-- Left Illustration: Real Estate Pipeline Graphic -->
+  <g class="float-item">
+    <!-- Property Building Vector Mock -->
+    <path d="M70 240 L70 140 L120 100 L170 140 L170 240 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5" />
+    <polygon points="120,90 60,138 180,138" fill="url(#primaryGrad)" fill-opacity="0.3" stroke="#818cf8" stroke-width="2" />
+    <rect x="90" y="150" width="22" height="22" rx="3" fill="#38bdf8" fill-opacity="0.6" />
+    <rect x="128" y="150" width="22" height="22" rx="3" fill="#38bdf8" fill-opacity="0.6" />
+    <rect x="90" y="185" width="22" height="22" rx="3" fill="#38bdf8" fill-opacity="0.6" />
+    <rect x="128" y="185" width="22" height="22" rx="3" fill="#818cf8" fill-opacity="0.9" />
+    <rect x="109" y="215" width="22" height="25" rx="2" fill="#6366f1" />
+  </g>
+
+  <!-- Central Content -->
+  <g transform="translate(240, 0)">
+    <!-- Top badge -->
+    <g transform="translate(0, 50)">
+      <rect width="210" height="28" rx="14" fill="#312e81" stroke="#6366f1" stroke-width="1.2" />
+      <circle cx="15" cy="14" r="5" fill="#34d399" />
+      <text x="30" y="19" class="tag" fill="#a5b4fc">🏢 CURATED CRM ECOSYSTEM</text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="0" y="130" class="title">Awesome Real Estate CRM</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="175" class="subtitle">Curated SaaS Platforms &amp; Open-Source Solutions for PropTech</text>
+    <text x="0" y="205" class="subtitle" font-size="16" fill="#64748b">Lead Routing • Sales Pipelines • MLS/IDX • Contact Automation • AI Agents</text>
+
+    <!-- Feature Badges -->
+    <g transform="translate(0, 245)">
+      <!-- Badge 1 -->
+      <g transform="translate(0, 0)">
+        <rect width="130" height="34" rx="8" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4" />
+        <text x="14" y="22" class="tag">🚀 SaaS Platforms</text>
+      </g>
+      <!-- Badge 2 -->
+      <g transform="translate(145, 0)">
+        <rect width="145" height="34" rx="8" fill="url(#cardGrad)" stroke="#818cf8" stroke-width="1" stroke-opacity="0.4" />
+        <text x="14" y="22" class="tag">⭐ Open-Source Apps</text>
+      </g>
+      <!-- Badge 3 -->
+      <g transform="translate(305, 0)">
+        <rect width="135" height="34" rx="8" fill="url(#cardGrad)" stroke="#c084fc" stroke-width="1" stroke-opacity="0.4" />
+        <text x="14" y="22" class="tag">🤖 AI-Ready Tech</text>
+      </g>
+      <!-- Badge 4 -->
+      <g transform="translate(455, 0)">
+        <rect width="140" height="34" rx="8" fill="url(#cardGrad)" stroke="#34d399" stroke-width="1" stroke-opacity="0.4" />
+        <text x="14" y="22" class="tag">📊 Price &amp; Free Tiers</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right Visual: Dynamic Interactive Hub Graphic -->
+  <g>
+    <!-- Outer Radar Rings -->
+    <circle cx="1020" cy="170" r="100" fill="none" stroke="#6366f1" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="6,6" />
+    <circle cx="1020" cy="170" r="70" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.4" />
+    <circle cx="1020" cy="170" r="40" fill="#1e1b4b" stroke="#818cf8" stroke-width="2" />
+    
+    <!-- Rotating radar beam -->
+    <g class="rotate-radar">
+      <line x1="1020" y1="170" x2="1020" y2="70" stroke="url(#primaryGrad)" stroke-width="2.5" />
+      <polygon points="1020,170 1005,90 1020,70" fill="url(#primaryGrad)" fill-opacity="0.25" />
+    </g>
+
+    <!-- Center Icon Symbol -->
+    <text x="1008" y="178" font-size="22" fill="#ffffff">⚡</text>
+
+    <!-- Orbiting Nodes -->
+    <g transform="translate(1020, 170)">
+      <circle cx="0" cy="-70" r="7" fill="#38bdf8" filter="url(#pulseGlow)" />
+      <circle cx="67" cy="22" r="6" fill="#c084fc" filter="url(#pulseGlow)" />
+      <circle cx="-60" cy="35" r="8" fill="#34d399" filter="url(#pulseGlow)" />
+    </g>
+  </g>
+</svg>
